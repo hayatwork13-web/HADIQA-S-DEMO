@@ -1,0 +1,6 @@
+{
+  "name": "Hadiqa's Makeup Studio",
+  "description": "Luxury Makeup Studio & Bridal Beauty Lounge near FPS College, Hyderabad. Experience premium bridal makeovers, party makeup, and beauty consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

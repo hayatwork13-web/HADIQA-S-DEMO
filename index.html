@@ -1,0 +1,1269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hadiqa's Makeup Studio | Luxury Bridal & Beauty Lounge</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              studioBg: '#FAF9F6',
+              studioSecondary: '#F4F4F5',
+              accentPink: '#AF8E53',
+              roseGold: '#AF8E53',
+              studioText: '#111111',
+              mutedText: '#52525B',
+              cardBg: '#FFFFFF',
+              studioBorder: '#E4E4E7',
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- Script -->
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="bg-luxury-pattern font-sans text-studioText selection:bg-[#F4F4F5] selection:text-[#AF8E53]">
+
+    <!-- ==========================================
+         NAVIGATION HEADER
+         ========================================== -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-[#FAF9F6]/60 backdrop-blur-md border-b border-[#E4E4E7]/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <a href="#hero" class="flex flex-col">
+          <span class="font-serif text-xl sm:text-2xl font-bold tracking-wider text-[#AF8E53]">Hadiqa's</span>
+          <span class="font-sans text-[9px] uppercase tracking-[0.25em] text-[#AF8E53] font-semibold -mt-1">Makeup Studio</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="#about" class="text-[#52525B] hover:text-[#AF8E53] transition-colors">About</a>
+          <a href="#lookbook" class="text-[#52525B] hover:text-[#AF8E53] transition-colors">Looks</a>
+          <a href="#services" class="text-[#52525B] hover:text-[#AF8E53] transition-colors">Services</a>
+          <a href="#bridal" class="text-[#52525B] hover:text-[#AF8E53] transition-colors">Bridal Experience</a>
+          <a href="#consultation" class="text-[#52525B] hover:text-[#AF8E53] transition-colors">Planner</a>
+          <a href="#contact" class="text-[#52525B] hover:text-[#AF8E53] transition-colors">Contact</a>
+        </nav>
+
+        <!-- CTAs -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="https://wa.me/923150010339" target="_blank" class="text-xs text-[#AF8E53] font-semibold flex items-center gap-1.5 hover:underline">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            +92 315 0010339
+          </a>
+          <a href="#contact" class="btn-luxury text-white text-xs px-5 py-2.5 rounded-full font-medium shadow-md transition-all hover:shadow-[#AF8E53]/20">
+            Book Appointment
+          </a>
+        </div>
+
+        <!-- Mobile Menu Btn -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1.5 focus:outline-none" aria-label="Toggle menu">
+          <span class="bar w-6 h-0.5 bg-[#AF8E53] transition-all duration-300"></span>
+          <span class="bar w-6 h-0.5 bg-[#AF8E53] transition-all duration-300"></span>
+          <span class="bar w-6 h-0.5 bg-[#AF8E53] transition-all duration-300"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden bg-[#FAF9F6] border-b border-[#E4E4E7] flex-col px-6 py-4 space-y-4 shadow-lg">
+        <a href="#about" class="mobile-nav-link text-sm font-medium text-[#52525B] hover:text-[#AF8E53]">About</a>
+        <a href="#lookbook" class="mobile-nav-link text-sm font-medium text-[#52525B] hover:text-[#AF8E53]">Looks</a>
+        <a href="#services" class="mobile-nav-link text-sm font-medium text-[#52525B] hover:text-[#AF8E53]">Services</a>
+        <a href="#bridal" class="mobile-nav-link text-sm font-medium text-[#52525B] hover:text-[#AF8E53]">Bridal Experience</a>
+        <a href="#consultation" class="mobile-nav-link text-sm font-medium text-[#52525B] hover:text-[#AF8E53]">Beauty Planner</a>
+        <a href="#contact" class="mobile-nav-link text-sm font-medium text-[#52525B] hover:text-[#AF8E53]">Contact</a>
+        <div class="pt-4 border-t border-[#E4E4E7]/50 flex items-center justify-between">
+          <a href="https://wa.me/923150010339" target="_blank" class="text-xs text-[#AF8E53] font-bold">WhatsApp Inquiry</a>
+          <a href="#contact" class="mobile-nav-link btn-luxury text-white text-xs px-4 py-2 rounded-full font-medium">Book Now</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="hero" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden min-h-screen flex items-center">
+      <!-- Decorative Ornaments -->
+      <div class="absolute top-1/4 left-10 w-72 h-72 bg-[#AF8E53]/5 rounded-full blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-[#AF8E53]/5 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 2s;"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Left Column: Copy -->
+          <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+            <!-- Google Rating Badge -->
+            <div class="inline-flex items-center gap-2 bg-white border border-[#E4E4E7] px-3 py-1.5 rounded-full shadow-sm">
+              <span class="flex items-center gap-0.5 text-amber-400">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </span>
+              <span class="text-xs font-bold text-studioText">4.7★ Google Rating</span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#E4E4E7]"></span>
+              <span class="text-xs text-mutedText font-medium">55+ Happy Brides</span>
+            </div>
+
+            <div class="space-y-4">
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-semibold tracking-tight text-studioText leading-[1.1]">
+                Luxury Makeup <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#AF8E53] to-[#18181B]">Studio Experience</span>
+              </h1>
+              <p class="text-base sm:text-lg text-mutedText max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                Experience premium bridal makeup, luxury beauty services, elegant hair styling, and personalized beauty transformations for your special moments. Crafted in our private VIP lounge.
+              </p>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+              <a href="#contact" class="w-full sm:w-auto btn-luxury text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-[#AF8E53]/30 transition-all text-center">
+                Book Appointment
+              </a>
+              <a href="https://wa.me/923150010339?text=Hello%20Hadiqa's%20Makeup%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="w-full sm:w-auto bg-white border border-[#E4E4E7] hover:border-[#AF8E53] text-[#AF8E53] hover:bg-[#F4F4F5] px-8 py-4 rounded-full font-semibold transition-all flex items-center justify-center gap-2">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.731-1.456L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966C16.53 1.978 14.063.952 11.435.951 6.002.951 1.58 5.322 1.576 10.75c-.001 1.706.45 3.371 1.306 4.849l-.995 3.637 3.76-.982z"/></svg>
+                Chat on WhatsApp
+              </a>
+            </div>
+
+            <!-- Features Bullet Train -->
+            <div class="grid grid-cols-2 gap-4 pt-6 max-w-lg mx-auto lg:mx-0 text-left">
+              <div class="flex items-center gap-2.5 text-xs font-semibold text-mutedText">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#AF8E53]"></span>
+                Bridal Makeover Experts
+              </div>
+              <div class="flex items-center gap-2.5 text-xs font-semibold text-mutedText">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#AF8E53]"></span>
+                100% International Brands
+              </div>
+              <div class="flex items-center gap-2.5 text-xs font-semibold text-mutedText">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#AF8E53]"></span>
+                Premium VIP Lounge
+              </div>
+              <div class="flex items-center gap-2.5 text-xs font-semibold text-mutedText">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#AF8E53]"></span>
+                Strict Hygiene Protocol
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Luxury Cards in Grid (Visual Anchor) -->
+          <div class="lg:col-span-5 relative mt-6 lg:mt-0">
+            <!-- Center Glowing Element -->
+            <div class="absolute inset-0 bg-[#AF8E53]/10 rounded-3xl blur-2xl animate-pulse-slow"></div>
+
+            <div class="grid grid-cols-2 gap-4 relative z-10">
+              
+              <!-- Card 1: Bridal Excellence -->
+              <div class="bg-white border border-[#E4E4E7] p-5 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+                <div class="w-10 h-10 rounded-full bg-[#F4F4F5] flex items-center justify-center text-[#AF8E53]">
+                  👑
+                </div>
+                <div>
+                  <h3 class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Bridal Luxe</h3>
+                  <p class="text-sm font-serif font-bold text-studioText mt-1">Classic Royal</p>
+                  <p class="text-[11px] text-mutedText mt-1.5 leading-relaxed">Elegant gold-gilded lids & rich crimson bridal artistry.</p>
+                </div>
+              </div>
+
+              <!-- Card 2: Makeup Artist -->
+              <div class="bg-white border border-[#E4E4E7] p-5 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1 mt-6">
+                <div class="w-10 h-10 rounded-full bg-[#F4F4F5] flex items-center justify-center text-[#AF8E53]">
+                  ✨
+                </div>
+                <div>
+                  <h3 class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Certified</h3>
+                  <p class="text-sm font-serif font-bold text-studioText mt-1">Hadiqa & Team</p>
+                  <p class="text-[11px] text-mutedText mt-1.5 leading-relaxed">Professional, highly trained premium bridal specialists.</p>
+                </div>
+              </div>
+
+              <!-- Card 3: HD Beauty -->
+              <div class="bg-white border border-[#E4E4E7] p-5 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+                <div class="w-10 h-10 rounded-full bg-[#F4F4F5] flex items-center justify-center text-[#AF8E53]">
+                  📸
+                </div>
+                <div>
+                  <h3 class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Camera Ready</h3>
+                  <p class="text-sm font-serif font-bold text-studioText mt-1">HD Airbrush</p>
+                  <p class="text-[11px] text-mutedText mt-1.5 leading-relaxed">Flawless, ultra-defined finish ideal for 4K video.</p>
+                </div>
+              </div>
+
+              <!-- Card 4: Satisfaction -->
+              <div class="bg-white border border-[#E4E4E7] p-5 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1 mt-6">
+                <div class="w-10 h-10 rounded-full bg-[#F4F4F5] flex items-center justify-center text-[#AF8E53]">
+                  💖
+                </div>
+                <div>
+                  <h3 class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Reviews</h3>
+                  <p class="text-sm font-serif font-bold text-studioText mt-1">4.7★ Rated</p>
+                  <p class="text-[11px] text-mutedText mt-1.5 leading-relaxed">Trusted across Hyderabad for exceptional service.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT US SECTION
+         ========================================== -->
+    <section id="about" class="py-20 bg-white border-y border-[#E4E4E7]/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          
+          <!-- Left Column: Elegant Visual Plate -->
+          <div class="relative flex items-center justify-center p-6">
+            <div class="absolute inset-0 bg-[#F4F4F5]/40 rounded-3xl transform -rotate-2"></div>
+            <div class="relative bg-white border-2 border-[#E4E4E7] p-8 sm:p-12 rounded-2xl space-y-6 shadow-sm w-full">
+              <!-- Corner Decorative Accents -->
+              <div class="absolute top-4 left-4 text-[#AF8E53] text-xs">◆</div>
+              <div class="absolute top-4 right-4 text-[#AF8E53] text-xs">◆</div>
+              <div class="absolute bottom-4 left-4 text-[#AF8E53] text-xs">◆</div>
+              <div class="absolute bottom-4 right-4 text-[#AF8E53] text-xs">◆</div>
+              
+              <div class="text-center space-y-2">
+                <span class="text-xs uppercase tracking-[0.25em] font-bold text-[#AF8E53]">Our Philosophy</span>
+                <h3 class="text-2xl font-serif font-semibold text-studioText">Timeless Artistry</h3>
+              </div>
+              
+              <p class="text-sm text-mutedText leading-relaxed text-center italic">
+                "We believe makeup is not about hiding who you are, but reflecting your inner majesty. Every line, shade, and shimmer is designed with ultimate luxury and precision to elevate your confidence on your most memorable days."
+              </p>
+
+              <div class="border-t border-[#E4E4E7] pt-6 grid grid-cols-3 gap-4 text-center">
+                <div>
+                  <p class="text-xl font-bold text-[#AF8E53]">100%</p>
+                  <p class="text-[10px] uppercase tracking-wider text-mutedText font-semibold mt-0.5">Original Brands</p>
+                </div>
+                <div>
+                  <p class="text-xl font-bold text-[#AF8E53]">55+</p>
+                  <p class="text-[10px] uppercase tracking-wider text-mutedText font-semibold mt-0.5">Google Reviews</p>
+                </div>
+                <div>
+                  <p class="text-xl font-bold text-[#AF8E53]">8+</p>
+                  <p class="text-[10px] uppercase tracking-wider text-mutedText font-semibold mt-0.5">Years Combined</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Description -->
+          <div class="space-y-8">
+            <div class="space-y-3">
+              <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">About Hadiqa's</span>
+              <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">
+                Luxury Bridal Beauty Lounge in Hyderabad
+              </h2>
+              <div class="w-12 h-0.5 bg-[#AF8E53]"></div>
+            </div>
+
+            <p class="text-sm text-mutedText leading-relaxed font-light">
+              Located in the heart of Tando Jahanian Defence near FPS College, Hadiqa's Makeup Studio is a premier sanctuary dedicated to high-end bridal transformations and luxurious personal makeover services.
+            </p>
+
+            <!-- Highlights list -->
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-[#F4F4F5] flex items-center justify-center text-xs text-[#AF8E53] shrink-0">✓</span>
+                <div>
+                  <h4 class="text-sm font-semibold text-studioText">Certified Master Artists</h4>
+                  <p class="text-xs text-mutedText mt-0.5">Directly trained under international style leads, ensuring global beauty standards.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-[#F4F4F5] flex items-center justify-center text-xs text-[#AF8E53] shrink-0">✓</span>
+                <div>
+                  <h4 class="text-sm font-semibold text-studioText">Premium Brands Only</h4>
+                  <p class="text-xs text-mutedText mt-0.5">We use strictly authentic luxury cosmetics (Dior, Chanel, Huda Beauty, NARS, Charlotte Tilbury).</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-[#F4F4F5] flex items-center justify-center text-xs text-[#AF8E53] shrink-0">✓</span>
+                <div>
+                  <h4 class="text-sm font-semibold text-studioText">Custom Consultation Engine</h4>
+                  <p class="text-xs text-mutedText mt-0.5">Every bride undergoes comprehensive skin profile mapping to construct the perfect matching palette.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#lookbook" class="inline-flex items-center gap-1 text-sm font-semibold text-[#AF8E53] hover:text-[#AF8E53] group transition-colors">
+                Explore Signature Looks 
+                <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         INTERACTIVE MAKEUP LOOKBOOK
+         ========================================== -->
+    <section id="lookbook" class="py-20 bg-studioSecondary/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-12">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">Interactive LOOKBOOK</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">Explore Our Signature Palettes</h2>
+          <p class="text-sm text-mutedText max-w-xl mx-auto">Click different looks to view details of our hand-crafted color schemes, techniques, and cosmetic structures.</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <!-- Looks Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
+          <button data-look="royal" class="look-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold border border-[#AF8E53] text-[#AF8E53] bg-[#F4F4F5] shadow-sm transition-all">
+            Classic Royal
+          </button>
+          <button data-look="dewy" class="look-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold border border-[#E4E4E7] text-[#52525B] bg-white hover:border-[#AF8E53] transition-all">
+            Dewy Glamour
+          </button>
+          <button data-look="smokey" class="look-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold border border-[#E4E4E7] text-[#52525B] bg-white hover:border-[#AF8E53] transition-all">
+            Smokey Drama
+          </button>
+          <button data-look="pastel" class="look-tab-btn px-5 py-2.5 rounded-full text-xs font-semibold border border-[#E4E4E7] text-[#52525B] bg-white hover:border-[#AF8E53] transition-all">
+            Soft Pastel
+          </button>
+        </div>
+
+        <!-- Look Panes Container -->
+        <div class="max-w-4xl mx-auto bg-white border border-[#E4E4E7] rounded-2xl p-6 sm:p-10 shadow-sm relative overflow-hidden">
+          
+          <!-- Decorative Background Circles -->
+          <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#F4F4F5] rounded-full opacity-60"></div>
+
+          <!-- PANE 1: ROYAL -->
+          <div id="look-royal" class="lookbook-pane active space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+              <div class="space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Brides Favorite</span>
+                <h3 class="text-2xl font-serif font-semibold text-studioText">Classic Royal Elegance</h3>
+                <p class="text-xs text-[#AF8E53] font-bold">Ideal for: Traditional Barat & Shendi ceremonies</p>
+                <p class="text-xs text-mutedText leading-relaxed">
+                  A timeless look focusing on majestic golden lids, crisp traditional black winged eyeliner, custom contouring for standard stage lighting, and a signature rich royal crimson matte lip.
+                </p>
+                <div class="pt-2">
+                  <a href="https://wa.me/923150010339?text=Hello%20Hadiqa's%20Makeup%20Studio%2C%20I%27m%20interested%20in%20booking%20the%20Classic%20Royal%20Bridal%20Look!" target="_blank" class="inline-flex items-center gap-1.5 btn-luxury text-white text-xs px-5 py-2.5 rounded-full font-medium">
+                    Book This Look on WhatsApp
+                  </a>
+                </div>
+              </div>
+              <!-- Color Palettes Visual representation with eyeshadow pans -->
+              <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-6 rounded-xl space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-studioText text-center">Eyeshadow & Color Swatches</h4>
+                <div class="grid grid-cols-4 gap-3">
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#E3A018] shadow-inner border border-[#AF8E53]" title="Royal Gold Shimmer"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Imperial Gold</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#8E3245] shadow-inner border border-[#AF8E53]" title="Royal Maroon Matte"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Deep Maroon</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#F5DEB3] shadow-inner border border-[#AF8E53]" title="Champagne Base"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Champagne</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#990011] shadow-inner border border-[#AF8E53]" title="Classic Scarlet Lips"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Royal Scarlet</span>
+                  </div>
+                </div>
+                <div class="pt-2 border-t border-[#E4E4E7]/50">
+                  <p class="text-[10px] text-mutedText italic text-center">Hover to see swatch detail. Real pigments are highly blended premium Dior & Huda Beauty shadows.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANE 2: DEWY GLAMOUR -->
+          <div id="look-dewy" class="lookbook-pane space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+              <div class="space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Modern Trend</span>
+                <h3 class="text-2xl font-serif font-semibold text-studioText">Glass-Skin Dewy Glamour</h3>
+                <p class="text-xs text-[#AF8E53] font-bold">Ideal for: Valima, Engagement, or Reception party</p>
+                <p class="text-xs text-mutedText leading-relaxed">
+                  A high-society aesthetic prioritizing extremely hydrated, radiant glass-skin base prep, paired with glistening rose gold lids, individual luxury silk lash extensions, and a high-gloss ombre pink lip.
+                </p>
+                <div class="pt-2">
+                  <a href="https://wa.me/923150010339?text=Hello%20Hadiqa's%20Makeup%20Studio%2C%20I%27m%20interested%20in%20booking%20the%20Glass-Skin%20Dewy%20Glamour%20Look!" target="_blank" class="inline-flex items-center gap-1.5 btn-luxury text-white text-xs px-5 py-2.5 rounded-full font-medium">
+                    Book This Look on WhatsApp
+                  </a>
+                </div>
+              </div>
+              <!-- Color Palettes Visual representation with eyeshadow pans -->
+              <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-6 rounded-xl space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-studioText text-center">Eyeshadow & Color Swatches</h4>
+                <div class="grid grid-cols-4 gap-3">
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#E5B5B5] shadow-inner border border-[#AF8E53]" title="Rose Gold Glow"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Rose Luster</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#EAD1C3] shadow-inner border border-[#AF8E53]" title="Peach Highlighter"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Nude Glow</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#BFA396] shadow-inner border border-[#AF8E53]" title="Bronze Crease"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Soft Bronze</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#EAA1B8] shadow-inner border border-[#AF8E53]" title="Sheer Gloss Pink"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Glossy Petal</span>
+                  </div>
+                </div>
+                <div class="pt-2 border-t border-[#E4E4E7]/50">
+                  <p class="text-[10px] text-mutedText italic text-center">Glow features liquid-glass highlighter pigments by Charlotte Tilbury.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANE 3: SMOKEY DRAMA -->
+          <div id="look-smokey" class="lookbook-pane space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+              <div class="space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">High Impact</span>
+                <h3 class="text-2xl font-serif font-semibold text-studioText">Smokey Charcoal & Gold</h3>
+                <p class="text-xs text-[#AF8E53] font-bold">Ideal for: High-end parties, Mehendi, or Weddings</p>
+                <p class="text-xs text-mutedText leading-relaxed">
+                  A high-fashion dramatic look with a custom blended dark charcoal and antique gold smokey eye, bold geometric eyeliner styling, luxury full lashes, and a matte nude lip profile to balance the design.
+                </p>
+                <div class="pt-2">
+                  <a href="https://wa.me/923150010339?text=Hello%20Hadiqa's%20Makeup%20Studio%2C%20I%27m%20interested%20in%20booking%20the%20Smokey%20Charcoal%20%26%20Gold%20Look!" target="_blank" class="inline-flex items-center gap-1.5 btn-luxury text-white text-xs px-5 py-2.5 rounded-full font-medium">
+                    Book This Look on WhatsApp
+                  </a>
+                </div>
+              </div>
+              <!-- Color Palettes Visual representation with eyeshadow pans -->
+              <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-6 rounded-xl space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-studioText text-center">Eyeshadow & Color Swatches</h4>
+                <div class="grid grid-cols-4 gap-3">
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#2E2E2E] shadow-inner border border-[#AF8E53]" title="Deep Charcoal Matte"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Coal Matte</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#C5A059] shadow-inner border border-[#AF8E53]" title="Antique Gold"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Antique Gold</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#5C4033] shadow-inner border border-[#AF8E53]" title="Espresso Brown"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Espresso</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#E4B5A5] shadow-inner border border-[#AF8E53]" title="Velvet Nude Lips"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Velvet Nude</span>
+                  </div>
+                </div>
+                <div class="pt-2 border-t border-[#E4E4E7]/50">
+                  <p class="text-[10px] text-mutedText italic text-center">Bold eye definitions blended with high-grade Anastasia Beverly Hills matrices.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANE 4: SOFT PASTEL -->
+          <div id="look-pastel" class="lookbook-pane space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+              <div class="space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Soft & Chic</span>
+                <h3 class="text-2xl font-serif font-semibold text-studioText">Ethereal Soft Pastel</h3>
+                <p class="text-xs text-[#AF8E53] font-bold">Ideal for: Daytime events, Engagements, or Pre-wedding shoots</p>
+                <p class="text-xs text-mutedText leading-relaxed">
+                  A gorgeous minimalist design focusing on soft velvet peach and rose blush eyes, delicate tightlining, feathered natural brows, soft contoured cheeks, and a muted rose velvet lip finish.
+                </p>
+                <div class="pt-2">
+                  <a href="https://wa.me/923150010339?text=Hello%20Hadiqa's%20Makeup%20Studio%2C%20I%27m%20interested%20in%20booking%20the%20Ethereal%20Soft%20Pastel%20Look!" target="_blank" class="inline-flex items-center gap-1.5 btn-luxury text-white text-xs px-5 py-2.5 rounded-full font-medium">
+                    Book This Look on WhatsApp
+                  </a>
+                </div>
+              </div>
+              <!-- Color Palettes Visual representation with eyeshadow pans -->
+              <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-6 rounded-xl space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-studioText text-center">Eyeshadow & Color Swatches</h4>
+                <div class="grid grid-cols-4 gap-3">
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#F3C2B3] shadow-inner border border-[#AF8E53]" title="Soft Peach Matte"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Soft Peach</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#E5ADB3] shadow-inner border border-[#AF8E53]" title="Pastel Blush"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Dusty Rose</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#FFEAE8] shadow-inner border border-[#AF8E53]" title="Highlight Shimmer"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Opal Glow</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="eyeshadow-pan w-12 h-12 rounded-full bg-[#D18E8E] shadow-inner border border-[#AF8E53]" title="Muted Rose Lips"></div>
+                    <span class="text-[9px] text-mutedText text-center font-semibold">Muted Rose</span>
+                  </div>
+                </div>
+                <div class="pt-2 border-t border-[#E4E4E7]/50">
+                  <p class="text-[10px] text-mutedText italic text-center">Delicate features highlighting soft, velvet, featherlight contour palettes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SERVICES LIST & PACKAGE CALCULATOR
+         ========================================== -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-16">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">Studio Menu</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">Luxury Services & Dynamic Planner</h2>
+          <p class="text-sm text-mutedText max-w-xl mx-auto">Select custom elements to estimate your package price instantly and generate a direct WhatsApp booking request.</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Services Listing & Calculator Selection (Left) -->
+          <div class="lg:col-span-7 space-y-6">
+            
+            <!-- Category Header -->
+            <div class="border-b border-[#E4E4E7] pb-3">
+              <h3 class="text-lg font-serif font-bold text-studioText">Select Your Desired Services:</h3>
+            </div>
+
+            <div class="space-y-4">
+              
+              <!-- Service Item 1 -->
+              <label class="flex items-start justify-between bg-[#FAF9F6] border border-[#E4E4E7] p-4 rounded-xl cursor-pointer hover:border-[#AF8E53] transition-all group">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="calc-service-item mt-1 rounded border-gray-300 text-[#AF8E53] focus:ring-[#AF8E53] w-4 h-4" data-price="45000" data-name="Signature Bridal Makeup" checked>
+                  <div>
+                    <h4 class="text-sm font-semibold text-studioText group-hover:text-[#AF8E53] transition-colors">Signature Bridal Makeup</h4>
+                    <p class="text-xs text-mutedText mt-1">Complete premium traditional wedding day makeup, lash mapping, and basic hair design.</p>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-sm font-bold text-[#AF8E53] block">Rs. 45,000</span>
+                  <span class="text-[10px] text-mutedText">Base Bridal</span>
+                </div>
+              </label>
+
+              <!-- Service Item 2 -->
+              <label class="flex items-start justify-between bg-[#FAF9F6] border border-[#E4E4E7] p-4 rounded-xl cursor-pointer hover:border-[#AF8E53] transition-all group">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="calc-service-item mt-1 rounded border-gray-300 text-[#AF8E53] focus:ring-[#AF8E53] w-4 h-4" data-price="60000" data-name="HD Bridal Masterpiece">
+                  <div>
+                    <h4 class="text-sm font-semibold text-studioText group-hover:text-[#AF8E53] transition-colors">HD Bridal Masterpiece</h4>
+                    <p class="text-xs text-mutedText mt-1">Camera-ready ultra-definition airbrush finish, 3D Mink lash, premium pre-makeup hydration serum lock.</p>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-sm font-bold text-[#AF8E53] block">Rs. 60,000</span>
+                  <span class="text-[10px] text-mutedText">HD Airbrush</span>
+                </div>
+              </label>
+
+              <!-- Service Item 3 -->
+              <label class="flex items-start justify-between bg-[#FAF9F6] border border-[#E4E4E7] p-4 rounded-xl cursor-pointer hover:border-[#AF8E53] transition-all group">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="calc-service-item mt-1 rounded border-gray-300 text-[#AF8E53] focus:ring-[#AF8E53] w-4 h-4" data-price="25000" data-name="Luxury Engagement Makeup">
+                  <div>
+                    <h4 class="text-sm font-semibold text-studioText group-hover:text-[#AF8E53] transition-colors">Luxury Engagement / Nikah Makeup</h4>
+                    <p class="text-xs text-mutedText mt-1">Luminous soft pastel or dewy glow palette design for engagement, registry, or intimate Nikah events.</p>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-sm font-bold text-[#AF8E53] block">Rs. 25,000</span>
+                  <span class="text-[10px] text-mutedText">Special Occasion</span>
+                </div>
+              </label>
+
+              <!-- Service Item 4 -->
+              <label class="flex items-start justify-between bg-[#FAF9F6] border border-[#E4E4E7] p-4 rounded-xl cursor-pointer hover:border-[#AF8E53] transition-all group">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="calc-service-item mt-1 rounded border-gray-300 text-[#AF8E53] focus:ring-[#AF8E53] w-4 h-4" data-price="12000" data-name="Premium Party Makeup">
+                  <div>
+                    <h4 class="text-sm font-semibold text-studioText group-hover:text-[#AF8E53] transition-colors">Premium Party Makeup</h4>
+                    <p class="text-xs text-mutedText mt-1">Glamorous, customizable guest makeup including high-shimmer shadows and elegant false eyelashes.</p>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-sm font-bold text-[#AF8E53] block">Rs. 12,000</span>
+                  <span class="text-[10px] text-mutedText">Per Makeover</span>
+                </div>
+              </label>
+
+              <!-- Service Item 5 -->
+              <label class="flex items-start justify-between bg-[#FAF9F6] border border-[#E4E4E7] p-4 rounded-xl cursor-pointer hover:border-[#AF8E53] transition-all group">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="calc-service-item mt-1 rounded border-gray-300 text-[#AF8E53] focus:ring-[#AF8E53] w-4 h-4" data-price="5000" data-name="Luxury Hair Styling">
+                  <div>
+                    <h4 class="text-sm font-semibold text-studioText group-hover:text-[#AF8E53] transition-colors">Premium Hair Styling & Setting</h4>
+                    <p class="text-xs text-mutedText mt-1">Custom updos, hollywood curls, braids, dupatta/hijab styling, and heavy crown flower pins setting.</p>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-sm font-bold text-[#AF8E53] block">Rs. 5,000</span>
+                  <span class="text-[10px] text-mutedText">Add-On / Style</span>
+                </div>
+              </label>
+
+              <!-- Service Item 6 -->
+              <label class="flex items-start justify-between bg-[#FAF9F6] border border-[#E4E4E7] p-4 rounded-xl cursor-pointer hover:border-[#AF8E53] transition-all group">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="calc-service-item mt-1 rounded border-gray-300 text-[#AF8E53] focus:ring-[#AF8E53] w-4 h-4" data-price="6000" data-name="Luxury Pre-Makeup Facial">
+                  <div>
+                    <h4 class="text-sm font-semibold text-studioText group-hover:text-[#AF8E53] transition-colors">Luxury Facial & Hydration Prep</h4>
+                    <p class="text-xs text-mutedText mt-1">Gentle enzyme exfoliation and moisture-infusion therapy to establish the perfect canvas.</p>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-sm font-bold text-[#AF8E53] block">Rs. 6,000</span>
+                  <span class="text-[10px] text-mutedText">Pre-Bridal Glow</span>
+                </div>
+              </label>
+
+            </div>
+          </div>
+
+          <!-- Price Output Board & WhatsApp Link (Right) -->
+          <div class="lg:col-span-5 lg:sticky lg:top-24">
+            <div class="bg-[#FAF9F6] border-2 border-[#AF8E53]/30 p-6 rounded-2xl space-y-6 shadow-sm">
+              <div class="text-center pb-4 border-b border-[#E4E4E7]">
+                <span class="text-[10px] uppercase tracking-widest font-bold text-[#AF8E53]">Your Selected Summary</span>
+                <h3 class="text-3xl font-serif font-bold text-[#AF8E53] mt-2" id="calc-base-total">Rs. 45,000</h3>
+                <p class="text-xs text-mutedText mt-1" id="calc-total-text">1 Luxury item(s) selected</p>
+              </div>
+
+              <!-- Selected Items List -->
+              <div class="space-y-3">
+                <h4 class="text-xs uppercase tracking-wider text-studioText font-bold">Package Breakdown:</h4>
+                <ul class="space-y-1.5" id="calc-selection-list">
+                  <!-- JS will populate -->
+                </ul>
+              </div>
+
+              <!-- Booking Box Info -->
+              <div class="bg-white border border-[#E4E4E7] p-4 rounded-xl text-xs text-mutedText space-y-2 leading-relaxed">
+                <p class="font-semibold text-studioText flex items-center gap-1">
+                  <span>📅</span> Private Studio Booking Terms:
+                </p>
+                <p>All bookings include full VIP lounge exclusivity. A 30% advance deposit is required to secure premium wedding season slots.</p>
+              </div>
+
+              <!-- Submit Button -->
+              <a href="#" id="calc-book-btn" class="btn-luxury text-white w-full py-4 rounded-full font-bold shadow-md hover:shadow-[#AF8E53]/30 transition-all flex items-center justify-center gap-2 text-sm">
+                <span>💬</span> Secure Slot via WhatsApp
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         WHY CHOOSE US
+         ========================================== -->
+    <section class="py-20 bg-studioSecondary/30 border-y border-[#E4E4E7]/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-16">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">The Studio Difference</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">Why Luxury Brides Choose Hadiqa's</h2>
+          <p class="text-sm text-mutedText max-w-xl mx-auto">Providing world-class bespoke bridal experiences tailored to celebrate your majestic moments.</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Block 1: Certified Artists -->
+          <div class="bg-white border border-[#E4E4E7] p-6 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-lg">👩‍🎨</div>
+            <h3 class="text-lg font-serif font-semibold text-studioText">Certified Makeup Artists</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Our senior specialists hold advanced certifications in premium global techniques, ensuring bespoke artistry.</p>
+          </div>
+
+          <!-- Block 2: Premium Products -->
+          <div class="bg-white border border-[#E4E4E7] p-6 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-lg">💄</div>
+            <h3 class="text-lg font-serif font-semibold text-studioText">100% Original Products</h3>
+            <p class="text-xs text-mutedText leading-relaxed">We strictly reject replicas. Only genuine global cosmetics (Chanel, Dior, Huda, Charlotte Tilbury) touch your skin.</p>
+          </div>
+
+          <!-- Block 3: Private Lounge -->
+          <div class="bg-white border border-[#E4E4E7] p-6 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-lg">🛋️</div>
+            <h3 class="text-lg font-serif font-semibold text-studioText">Private VIP Lounge</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Enjoy private sessions. Our studio provides standard VIP spacing with comfortable lounges for your comfort.</p>
+          </div>
+
+          <!-- Block 4: Skin-Science -->
+          <div class="bg-white border border-[#E4E4E7] p-6 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-lg">🧬</div>
+            <h3 class="text-lg font-serif font-semibold text-studioText">Modern Beauty Techniques</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Specialized skin-mapping determines custom hydration prep, preventing flaking and preserving your base 24h.</p>
+          </div>
+
+          <!-- Block 5: Hygiene -->
+          <div class="bg-white border border-[#E4E4E7] p-6 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-lg">🧼</div>
+            <h3 class="text-lg font-serif font-semibold text-studioText">Sterilized Sanitized Tools</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Safety is paramount. All beauty blenders, brushes, and metal tools undergo strict sanitization before every guest.</p>
+          </div>
+
+          <!-- Block 6: Happy Clients -->
+          <div class="bg-white border border-[#E4E4E7] p-6 rounded-2xl shadow-sm hover:shadow-md transition-all space-y-4 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-lg">🌟</div>
+            <h3 class="text-lg font-serif font-semibold text-studioText">Client-First Satisfaction</h3>
+            <p class="text-xs text-mutedText leading-relaxed">We listen actively to your preferences, designing a transformation that makes you feel incredibly confident.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         BRIDAL EXPERIENCE (THE JOURNEY)
+         ========================================== -->
+    <section id="bridal" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-16">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">The VIP Bridal Journey</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">The Hadiqa Bridal Experience</h2>
+          <p class="text-sm text-mutedText max-w-xl mx-auto">Understanding our multi-step premium bridal alignment, structured to ensure ultimate elegance on your wedding day.</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <!-- Journey Steps -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+          
+          <!-- Connective line (Desktop only) -->
+          <div class="hidden md:block absolute top-[45px] left-10 right-10 h-0.5 bg-[#E4E4E7] z-0"></div>
+
+          <!-- Step 1 -->
+          <div class="relative z-10 space-y-4 text-center md:text-left">
+            <div class="w-12 h-12 rounded-full bg-white border-2 border-[#AF8E53] text-[#AF8E53] flex items-center justify-center font-bold font-mono mx-auto md:mx-0 shadow-sm">
+              01
+            </div>
+            <h3 class="text-base font-serif font-bold text-studioText">VIP Skin Mapping</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Detailed analysis of skin type, texture, and tone to design matching hydration bases and cosmetic sets.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="relative z-10 space-y-4 text-center md:text-left">
+            <div class="w-12 h-12 rounded-full bg-white border-2 border-[#AF8E53] text-[#AF8E53] flex items-center justify-center font-bold font-mono mx-auto md:mx-0 shadow-sm">
+              02
+            </div>
+            <h3 class="text-base font-serif font-bold text-studioText">Look designing</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Designing personalized eye color templates and matching lip palettes aligned with your heavy wedding gown colors.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="relative z-10 space-y-4 text-center md:text-left">
+            <div class="w-12 h-12 rounded-full bg-white border-2 border-[#AF8E53] text-[#AF8E53] flex items-center justify-center font-bold font-mono mx-auto md:mx-0 shadow-sm">
+              03
+            </div>
+            <h3 class="text-base font-serif font-bold text-studioText">Dupatta & Settings</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Heavy bridal dupatta draping, royal crown flower pins setting, and sturdy jewelry pins locking on the wedding day.</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="relative z-10 space-y-4 text-center md:text-left">
+            <div class="w-12 h-12 rounded-full bg-[#AF8E53] border-2 border-[#AF8E53] text-white flex items-center justify-center font-bold font-mono mx-auto md:mx-0 shadow-md">
+              04
+            </div>
+            <h3 class="text-base font-serif font-bold text-[#AF8E53]">The Master Reveal</h3>
+            <p class="text-xs text-mutedText leading-relaxed">Applying ultimate micro-setting sprays for 24-hour flawless security. Ready to capture everlasting memories.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         INTERACTIVE BEAUTY CONSULTATION PLANNER
+         ========================================== -->
+    <section id="consultation" class="py-20 bg-studioSecondary/30 border-y border-[#E4E4E7]/50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        
+        <div class="text-center space-y-3 mb-12">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">Personalized Advice</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">Beauty Consultation Planner</h2>
+          <p class="text-sm text-mutedText">Answer 3 simple questions about your style goal to get custom beauty advice and our matching service recommended!</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <!-- Consultation Card -->
+        <div class="bg-white border border-[#E4E4E7] rounded-2xl p-6 sm:p-10 shadow-sm">
+          
+          <div id="consultation-form-box" class="space-y-8">
+            
+            <!-- Progress Bar -->
+            <div class="w-full bg-[#FAF9F6] h-1.5 rounded-full overflow-hidden border border-[#E4E4E7]/50">
+              <div id="consultation-progress" class="bg-gradient-to-r from-[#AF8E53] to-[#18181B] h-full w-0 transition-all duration-300"></div>
+            </div>
+
+            <!-- STEP 1: OCCASION -->
+            <div class="consultation-step active space-y-4">
+              <h3 class="text-base font-serif font-bold text-studioText text-center">1. What is the occasion you are booking for?</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <button type="button" data-category="occasion" data-val="bridal" class="consultation-option border border-[#E4E4E7] bg-white p-5 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-2 group">
+                  <span class="text-2xl">👰</span>
+                  <span class="text-xs font-semibold text-studioText">Grand Bridal Makeover</span>
+                  <span class="check-icon hidden text-xs text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="occasion" data-val="engagement" class="consultation-option border border-[#E4E4E7] bg-white p-5 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-2 group">
+                  <span class="text-2xl">💍</span>
+                  <span class="text-xs font-semibold text-studioText">Nikah / Engagement</span>
+                  <span class="check-icon hidden text-xs text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="occasion" data-val="party" class="consultation-option border border-[#E4E4E7] bg-white p-5 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-2 group">
+                  <span class="text-2xl">💃</span>
+                  <span class="text-xs font-semibold text-studioText">Party Makeup / Guest</span>
+                  <span class="check-icon hidden text-xs text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 2: PREFERRED FINISH -->
+            <div class="consultation-step space-y-4">
+              <h3 class="text-base font-serif font-bold text-studioText text-center">2. What is your preferred makeup finish style?</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <button type="button" data-category="finish" data-val="hd" class="consultation-option border border-[#E4E4E7] bg-white p-5 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-2 group">
+                  <span class="text-2xl">📸</span>
+                  <span class="text-xs font-semibold text-studioText">HD Airbrush Flawless</span>
+                  <span class="check-icon hidden text-xs text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="finish" data-val="traditional" class="consultation-option border border-[#E4E4E7] bg-white p-5 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-2 group">
+                  <span class="text-2xl">👑</span>
+                  <span class="text-xs font-semibold text-studioText">Classic Traditional Royal</span>
+                  <span class="check-icon hidden text-xs text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="finish" data-val="bold" class="consultation-option border border-[#E4E4E7] bg-white p-5 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-2 group">
+                  <span class="text-2xl">✨</span>
+                  <span class="text-xs font-semibold text-studioText">Bold Glamour & Smokey</span>
+                  <span class="check-icon hidden text-xs text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 3: SKIN TYPE -->
+            <div class="consultation-step space-y-4">
+              <h3 class="text-base font-serif font-bold text-studioText text-center">3. What best describes your skin profile?</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                <button type="button" data-category="skinType" data-val="dry" class="consultation-option border border-[#E4E4E7] bg-white p-4 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-1 group">
+                  <span class="text-lg">💧</span>
+                  <span class="text-[11px] font-semibold text-studioText">Dry Skin</span>
+                  <span class="check-icon hidden text-[10px] text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="skinType" data-val="oily" class="consultation-option border border-[#E4E4E7] bg-white p-4 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-1 group">
+                  <span class="text-lg">✨</span>
+                  <span class="text-[11px] font-semibold text-studioText">Oily Skin</span>
+                  <span class="check-icon hidden text-[10px] text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="skinType" data-val="combination" class="consultation-option border border-[#E4E4E7] bg-white p-4 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-1 group">
+                  <span class="text-lg">⚖️</span>
+                  <span class="text-[11px] font-semibold text-studioText">Combination</span>
+                  <span class="check-icon hidden text-[10px] text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+                <button type="button" data-category="skinType" data-val="sensitive" class="consultation-option border border-[#E4E4E7] bg-white p-4 rounded-xl hover:border-[#AF8E53] hover:bg-[#FAF9F6] transition-all text-center flex flex-col items-center gap-1 group">
+                  <span class="text-lg">🛡️</span>
+                  <span class="text-[11px] font-semibold text-studioText">Sensitive</span>
+                  <span class="check-icon hidden text-[10px] text-[#AF8E53] font-bold">✓ Selected</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Questionnaire Controls -->
+            <div class="flex items-center justify-between pt-4 border-t border-[#E4E4E7]/50">
+              <button id="consultation-prev" class="invisible text-xs font-semibold text-[#AF8E53] flex items-center gap-1 hover:underline">
+                ← Go Back
+              </button>
+              <button id="consultation-next" disabled class="opacity-40 cursor-not-allowed bg-gradient-to-r from-[#AF8E53] to-[#18181B] text-white text-xs font-semibold px-6 py-3 rounded-full flex items-center gap-1.5 shadow-md hover:shadow-lg transition-all">
+                Continue →
+              </button>
+            </div>
+
+          </div>
+
+          <!-- RESULT CARD (HIDDEN BY DEFAULT) -->
+          <div id="consultation-result" class="hidden space-y-6 text-center">
+            <div class="w-16 h-16 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center text-2xl mx-auto shadow-inner animate-bounce">
+              ✓
+            </div>
+            <div class="space-y-2">
+              <span class="text-xs uppercase tracking-widest font-bold text-[#AF8E53]">Your Perfect Studio Match</span>
+              <h3 class="text-2xl font-serif font-semibold text-[#AF8E53]" id="recommended-title">Recommended Package</h3>
+              <p class="text-xs text-mutedText max-w-lg mx-auto" id="recommended-desc">Detail summary of recommendation</p>
+            </div>
+
+            <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-5 rounded-xl text-left max-w-lg mx-auto space-y-3">
+              <h4 class="text-xs uppercase tracking-wider text-studioText font-bold">Included custom styling:</h4>
+              <ul class="space-y-2" id="recommended-features">
+                <!-- Javascript will populate -->
+              </ul>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto pt-4">
+              <button id="consultation-restart" class="w-full sm:w-auto text-xs font-bold text-[#52525B] hover:text-[#AF8E53] border border-[#E4E4E7] px-6 py-3.5 rounded-full transition-all bg-white hover:bg-[#FAF9F6]">
+                Restart Planner
+              </button>
+              <a href="#" id="consultation-book-whatsapp" class="w-full sm:w-auto btn-luxury text-white text-xs font-bold px-6 py-3.5 rounded-full shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                <span>💬</span> Book Recommended on WhatsApp
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TESTIMONIALS SECTION
+         ========================================== -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-16">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">Client Stories</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">Reviews From Our Luxury Guests</h2>
+          <p class="text-sm text-mutedText max-w-xl mx-auto">Read honest feedback from gorgeous brides and guests we had the ultimate privilege of designing.</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <!-- Testimonial Slider Panel -->
+        <div class="max-w-3xl mx-auto relative px-4">
+          
+          <!-- Card 1 -->
+          <div class="testimonial-card bg-[#FAF9F6] border border-[#E4E4E7] p-8 sm:p-12 rounded-2xl relative shadow-sm text-center space-y-6 transition-all duration-500">
+            <span class="absolute top-6 left-6 text-5xl font-serif text-[#E4E4E7]">“</span>
+            
+            <div class="flex items-center justify-center gap-1 text-amber-400">
+              ★ ★ ★ ★ ★
+            </div>
+
+            <p class="text-base sm:text-lg text-studioText font-serif italic leading-relaxed">
+              "Booking Hadiqa for my wedding was the single best decision I made. My HD Airbrush base remained flawless and smooth through the long dinner and heavy studio lights. I received countless compliments on my eyes! Truly high-end."
+            </p>
+
+            <div class="space-y-1">
+              <h4 class="text-sm font-semibold text-studioText">Saba Qureshi</h4>
+              <p class="text-[10px] uppercase tracking-widest text-[#AF8E53] font-bold">Bridal Makeover Bride</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="testimonial-card hidden bg-[#FAF9F6] border border-[#E4E4E7] p-8 sm:p-12 rounded-2xl relative shadow-sm text-center space-y-6 transition-all duration-500 opacity-0">
+            <span class="absolute top-6 left-6 text-5xl font-serif text-[#E4E4E7]">“</span>
+            
+            <div class="flex items-center justify-center gap-1 text-amber-400">
+              ★ ★ ★ ★ ★
+            </div>
+
+            <p class="text-base sm:text-lg text-studioText font-serif italic leading-relaxed">
+              "I got my engagement makeup done here. I wanted a very soft, dewy, minimalist look. Hadiqa listened so patiently and designed the most beautiful rose gold eyes and custom ombre lip. Highly recommend to everyone in Hyderabad!"
+            </p>
+
+            <div class="space-y-1">
+              <h4 class="text-sm font-semibold text-studioText">Ayesha Khan</h4>
+              <p class="text-[10px] uppercase tracking-widest text-[#AF8E53] font-bold">Engagement Guest</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="testimonial-card hidden bg-[#FAF9F6] border border-[#E4E4E7] p-8 sm:p-12 rounded-2xl relative shadow-sm text-center space-y-6 transition-all duration-500 opacity-0">
+            <span class="absolute top-6 left-6 text-5xl font-serif text-[#E4E4E7]">“</span>
+            
+            <div class="flex items-center justify-center gap-1 text-amber-400">
+              ★ ★ ★ ★ ★
+            </div>
+
+            <p class="text-base sm:text-lg text-studioText font-serif italic leading-relaxed">
+              "Most hygienic studio in Hyderabad. I was extremely worried about product authenticity, but Hadiqa opened brand new Dior foundations right in front of me. The private bridal suite made me feel like absolute royalty."
+            </p>
+
+            <div class="space-y-1">
+              <h4 class="text-sm font-semibold text-studioText">Fiza Baloch</h4>
+              <p class="text-[10px] uppercase tracking-widest text-[#AF8E53] font-bold">HD Premium Bride</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="testimonial-card hidden bg-[#FAF9F6] border border-[#E4E4E7] p-8 sm:p-12 rounded-2xl relative shadow-sm text-center space-y-6 transition-all duration-500 opacity-0">
+            <span class="absolute top-6 left-6 text-5xl font-serif text-[#E4E4E7]">“</span>
+            
+            <div class="flex items-center justify-center gap-1 text-amber-400">
+              ★ ★ ★ ★ ★
+            </div>
+
+            <p class="text-base sm:text-lg text-studioText font-serif italic leading-relaxed">
+              "We booked Hadiqa's Makeup Studio for three party makeovers. All of us got completely unique hair and cosmetics designed according to our skin types and outfits. Outstanding speed, precision, and friendly team!"
+            </p>
+
+            <div class="space-y-1">
+              <h4 class="text-sm font-semibold text-studioText">Zainab Fatima</h4>
+              <p class="text-[10px] uppercase tracking-widest text-[#AF8E53] font-bold">Party Client Group</p>
+            </div>
+          </div>
+
+          <!-- Dots Navigation -->
+          <div class="flex items-center justify-center gap-2 mt-8">
+            <button class="t-dot w-2 h-2 rounded-full bg-[#AF8E53] transition-all duration-300" data-idx="0"></button>
+            <button class="t-dot w-2 h-2 rounded-full bg-[#E4E4E7] transition-all duration-300" data-idx="1"></button>
+            <button class="t-dot w-2 h-2 rounded-full bg-[#E4E4E7] transition-all duration-300" data-idx="2"></button>
+            <button class="t-dot w-2 h-2 rounded-full bg-[#E4E4E7] transition-all duration-300" data-idx="3"></button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         APPOINTMENT CTA
+         ========================================== -->
+    <section class="py-20 bg-gradient-to-br from-[#AF8E53]/5 via-[#FAF9F6] to-[#18181B]/5 text-center relative overflow-hidden border-y border-[#E4E4E7]/60">
+      <div class="absolute inset-0 bg-luxury-pattern opacity-30"></div>
+      
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 space-y-8">
+        <span class="text-xs uppercase tracking-[0.25em] font-bold text-[#AF8E53]">Reservations & Bookings</span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-semibold text-studioText leading-tight">
+          Secure Your Signature Makeover Today
+        </h2>
+        <p class="text-sm sm:text-base text-mutedText max-w-xl mx-auto leading-relaxed">
+          Due to heavy bridal season reservations, we highly advise booking your wedding and party slots 3 to 6 weeks in advance to ensure availability.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+          <a href="#contact" class="w-full sm:w-auto btn-luxury text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-[#AF8E53]/30 transition-all text-center">
+            Request Studio Booking
+          </a>
+          <button class="fast-inquire-btn w-full sm:w-auto bg-white border border-[#E4E4E7] hover:border-[#AF8E53] text-[#AF8E53] hover:bg-[#F4F4F5] px-8 py-4 rounded-full font-bold transition-all flex items-center justify-center gap-2">
+            Instant WhatsApp Consult
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT & LOCATION CARD
+         ========================================== -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-16">
+          <span class="text-xs uppercase tracking-[0.2em] font-bold text-[#AF8E53]">Find & Reach Us</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-studioText">Schedule Your Studio Session</h2>
+          <p class="text-sm text-mutedText max-w-xl mx-auto">Fill out our standard booking form below to instantly trigger a formatted booking request over WhatsApp.</p>
+          <div class="w-12 h-0.5 bg-[#AF8E53] mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Contact Details Column (Left - 5 cols) -->
+          <div class="lg:col-span-5 space-y-8">
+            
+            <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-6 rounded-2xl space-y-6">
+              <h3 class="text-lg font-serif font-bold text-studioText border-b border-[#E4E4E7] pb-3">Hadiqa's Makeup Studio</h3>
+              
+              <!-- Location -->
+              <div class="flex items-start gap-3">
+                <span class="text-xl">📍</span>
+                <div>
+                  <h4 class="text-sm font-semibold text-studioText">Our Address</h4>
+                  <p class="text-xs text-mutedText leading-relaxed mt-0.5">
+                    Near FPS College, Tando Jahanian Defence,<br>
+                    Hyderabad, 71000, Pakistan.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="flex items-start gap-3">
+                <span class="text-xl">📞</span>
+                <div>
+                  <h4 class="text-sm font-semibold text-studioText">Call & WhatsApp</h4>
+                  <p class="text-xs text-mutedText leading-relaxed mt-0.5">
+                    +92 315 0010339
+                  </p>
+                </div>
+              </div>
+
+              <!-- Hours -->
+              <div class="flex items-start gap-3">
+                <span class="text-xl">🕒</span>
+                <div>
+                  <h4 class="text-sm font-semibold text-studioText">Studio Hours</h4>
+                  <p class="text-xs text-mutedText leading-relaxed mt-0.5">
+                    Monday – Sunday: 11:00 AM – 8:00 PM<br>
+                    <span class="italic text-[#AF8E53]">(Prior Appointment Recommended)</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stylized Offline Map Widget -->
+            <div class="bg-[#FAF9F6] border border-[#E4E4E7] p-5 rounded-2xl space-y-4 text-center">
+              <div class="w-12 h-12 rounded-full bg-[#F4F4F5] flex items-center justify-center text-[#AF8E53] mx-auto text-xl">🗺️</div>
+              <h4 class="text-sm font-serif font-bold text-studioText">How to Find Our Studio</h4>
+              <p class="text-xs text-mutedText max-w-xs mx-auto leading-relaxed">
+                We are situated right next to FPS College in Tando Jahanian Defence, one of Hyderabad's most easily accessible premium residential sectors.
+              </p>
+              <div class="pt-2">
+                <a href="https://maps.google.com/?q=Near+FPS+College+Tando+Jahanian+Defence+Hyderabad+Pakistan" target="_blank" class="inline-flex items-center gap-1.5 bg-white border border-[#E4E4E7] hover:border-[#AF8E53] text-[#AF8E53] hover:bg-[#F4F4F5] text-xs px-5 py-2.5 rounded-full font-semibold transition-all shadow-sm">
+                  🧭 Open in Google Maps
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Booking Form Column (Right - 7 cols) -->
+          <div class="lg:col-span-7 bg-[#FAF9F6] border border-[#E4E4E7] p-6 sm:p-10 rounded-2xl shadow-sm">
+            
+            <form id="studio-contact-form" class="space-y-6">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Name -->
+                <div class="space-y-2">
+                  <label for="form-name" class="text-xs font-bold uppercase tracking-wider text-studioText block">Full Name *</label>
+                  <input type="text" id="form-name" required placeholder="E.g., Saba Qureshi" class="w-full bg-white border border-[#E4E4E7] focus:border-[#AF8E53] focus:ring-[#AF8E53]/20 rounded-xl px-4 py-3 text-sm transition-all focus:outline-none">
+                </div>
+                <!-- Phone -->
+                <div class="space-y-2">
+                  <label for="form-phone" class="text-xs font-bold uppercase tracking-wider text-studioText block">Phone / WhatsApp *</label>
+                  <input type="tel" id="form-phone" required placeholder="E.g., +92 315 0010339" class="w-full bg-white border border-[#E4E4E7] focus:border-[#AF8E53] focus:ring-[#AF8E53]/20 rounded-xl px-4 py-3 text-sm transition-all focus:outline-none">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Service dropdown -->
+                <div class="space-y-2">
+                  <label for="form-service" class="text-xs font-bold uppercase tracking-wider text-studioText block">Service Desired *</label>
+                  <select id="form-service" required class="w-full bg-white border border-[#E4E4E7] focus:border-[#AF8E53] focus:ring-[#AF8E53]/20 rounded-xl px-4 py-3.5 text-sm transition-all focus:outline-none text-mutedText">
+                    <option value="">-- Choose a service --</option>
+                    <option value="signature_bridal">Signature Bridal Makeup</option>
+                    <option value="hd_bridal">HD Bridal Masterpiece</option>
+                    <option value="engagement">Engagement / Nikah Makeup</option>
+                    <option value="party_makeup">Premium Party Makeup</option>
+                    <option value="facial_hydration">Facial & Skin Prep</option>
+                    <option value="hair_design">Hair Styling & Setting</option>
+                  </select>
+                </div>
+                <!-- Date picker -->
+                <div class="space-y-2">
+                  <label for="form-date" class="text-xs font-bold uppercase tracking-wider text-studioText block">Target Appointment Date</label>
+                  <input type="date" id="form-date" class="w-full bg-white border border-[#E4E4E7] focus:border-[#AF8E53] focus:ring-[#AF8E53]/20 rounded-xl px-4 py-3 text-sm transition-all focus:outline-none text-mutedText">
+                </div>
+              </div>
+
+              <!-- Note -->
+              <div class="space-y-2">
+                <label for="form-note" class="text-xs font-bold uppercase tracking-wider text-studioText block">Additional Preferences</label>
+                <textarea id="form-note" rows="3" placeholder="Tell us if you have heavy hair draping preferences, jewelry pins setting needs, or specific skin sensitivities..." class="w-full bg-white border border-[#E4E4E7] focus:border-[#AF8E53] focus:ring-[#AF8E53]/20 rounded-xl px-4 py-3 text-sm transition-all focus:outline-none"></textarea>
+              </div>
+
+              <!-- Action btn -->
+              <div>
+                <button type="submit" class="w-full btn-luxury text-white py-4 rounded-full font-bold shadow-md hover:shadow-[#AF8E53]/30 transition-all text-sm flex items-center justify-center gap-2">
+                  <span>💌</span> Send WhatsApp Booking Inquiry
+                </button>
+              </div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="bg-[#FAF9F6] border-t border-[#E4E4E7] py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start border-b border-[#E4E4E7]/50 pb-8">
+          
+          <!-- Logo Block (4 cols) -->
+          <div class="md:col-span-4 space-y-4 text-center md:text-left">
+            <a href="#hero" class="flex flex-col inline-block">
+              <span class="font-serif text-2xl font-bold tracking-wider text-[#AF8E53]">Hadiqa's</span>
+              <span class="font-sans text-[10px] uppercase tracking-[0.25em] text-[#AF8E53] font-semibold -mt-1">Makeup Studio</span>
+            </a>
+            <p class="text-xs text-mutedText leading-relaxed">
+              Bespoke luxury bridal and personal makeover lounge delivering world-class premium beauty artistry in Hyderabad, Pakistan.
+            </p>
+          </div>
+
+          <!-- Links 1 (4 cols) -->
+          <div class="md:col-span-4 space-y-3 text-center">
+            <h4 class="text-xs font-bold uppercase tracking-widest text-[#AF8E53]">Quick Links</h4>
+            <div class="flex flex-col gap-2 text-xs text-mutedText">
+              <a href="#about" class="hover:text-[#AF8E53] transition-colors">About Story</a>
+              <a href="#lookbook" class="hover:text-[#AF8E53] transition-colors">Lookbook Looks</a>
+              <a href="#services" class="hover:text-[#AF8E53] transition-colors">Studio Menu</a>
+              <a href="#consultation" class="hover:text-[#AF8E53] transition-colors">Beauty Planner</a>
+            </div>
+          </div>
+
+          <!-- Links 2 (4 cols) -->
+          <div class="md:col-span-4 space-y-3 text-center md:text-right">
+            <h4 class="text-xs font-bold uppercase tracking-widest text-[#AF8E53]">Connect With Us</h4>
+            <div class="flex flex-col gap-2 text-xs text-mutedText items-center md:items-end">
+              <a href="https://wa.me/923150010339" target="_blank" class="hover:text-[#AF8E53] transition-colors flex items-center gap-1.5">
+                <span>💬</span> WhatsApp Inquiry
+              </a>
+              <a href="https://facebook.com" target="_blank" class="hover:text-[#AF8E53] transition-colors flex items-center gap-1.5">
+                <span>📘</span> Facebook Page
+              </a>
+              <a href="https://instagram.com" target="_blank" class="hover:text-[#AF8E53] transition-colors flex items-center gap-1.5">
+                <span>📸</span> Instagram Showcase
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-mutedText gap-4">
+          <p>© 2026 Hadiqa's Makeup Studio. All Rights Reserved. Near FPS College, Hyderabad.</p>
+          <div class="flex gap-4">
+            <span class="font-semibold text-studioText">Luxury Bridal Beauty Lounge</span>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </body>
+</html>
